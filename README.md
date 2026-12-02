@@ -17,7 +17,7 @@ In self-hosted n8n, sign in as an owner or admin. Open **Settings → Community 
 Sign in to Applications and copy the API key from the General Application card.
 
 1. Sign in at [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=grokn8n_readme_api_key).
-2. Open **General application** and copy its API key, or choose **Manage Keys → Create** for a separate n8n key.
+2. Find **General application**. If no key is shown on the card, select **Create API Key** first. Then copy its API key, or choose **Manage Keys → Create** for a separate n8n key.
 3. Check Grok Video access, current pricing and balance. If **Allowed APIs** is enabled, include both `/grok/videos` and `/grok/tasks`.
 
 ![Copy an existing key or open Manage Keys](https://raw.githubusercontent.com/AceDataCloud/GrokDify/468ddfea0493e7d7c69b62ca58e1681e810d04af/_assets/tutorial/get-api-key-en.png)
