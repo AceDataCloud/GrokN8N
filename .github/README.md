@@ -24,8 +24,6 @@ Sign in to Applications and copy the API key from the General Application card.
 
 ![Copy an existing key or open Manage Keys](https://raw.githubusercontent.com/AceDataCloud/GrokDify/468ddfea0493e7d7c69b62ca58e1681e810d04af/_assets/tutorial/get-api-key-en.png)
 
-![Create a separate key](https://raw.githubusercontent.com/AceDataCloud/GrokDify/468ddfea0493e7d7c69b62ca58e1681e810d04af/_assets/tutorial/create-api-key-en.png)
-
 Copy only the application token. Do not include `Bearer `, quotation marks or a platform management token. Keep it out of workflow exports and screenshots.
 
 ### 3. Save the credential in n8n
